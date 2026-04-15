@@ -1,0 +1,9 @@
+# Requires Python 3.10 (face_recognition / dlib wheels not available for 3.13)
+click==8.3.2
+colorama==0.4.6
+dlib==19.22.99
+face-recognition==1.3.0
+face-recognition-models==0.3.0
+numpy==1.26.4
+opencv-python==4.13.0.92
+pillow==12.2.0
